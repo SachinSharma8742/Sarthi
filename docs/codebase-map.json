@@ -1,0 +1,3034 @@
+{
+  "generated_at": "2026-07-09T12:48:00Z",
+  "repository": "SachinSharma8742/Sarthi",
+  "files": [
+    {
+      "file": "README.md",
+      "module_category": "config",
+      "exports": [],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "infra"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": []
+    },
+    {
+      "file": "System Architecture.png",
+      "module_category": "other",
+      "exports": [],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [],
+      "runtime_side_effects": [],
+      "external_dependencies": []
+    },
+    {
+      "file": "app/api/alerts/route.ts",
+      "module_category": "api-route",
+      "exports": [
+        "DELETE",
+        "GET",
+        "POST",
+        "PUT",
+        "dynamic"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/database-operations.ts"
+      ],
+      "tags": [
+        "data",
+        "infra",
+        "routing"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "mongodb",
+        "next/server"
+      ]
+    },
+    {
+      "file": "app/api/auth/authority/signin/route.ts",
+      "module_category": "api-route",
+      "exports": [
+        "POST",
+        "dynamic"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/auth-server.ts",
+        "lib/security.ts"
+      ],
+      "tags": [
+        "data",
+        "infra",
+        "routing"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "mongodb",
+        "next/server"
+      ]
+    },
+    {
+      "file": "app/api/auth/signin/route.ts",
+      "module_category": "api-route",
+      "exports": [
+        "POST"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/auth-server.ts",
+        "lib/mongodb.ts"
+      ],
+      "tags": [
+        "data",
+        "infra",
+        "routing"
+      ],
+      "runtime_side_effects": [
+        "mongodb operations"
+      ],
+      "external_dependencies": [
+        "next/server"
+      ]
+    },
+    {
+      "file": "app/api/auth/signup/route.ts",
+      "module_category": "api-route",
+      "exports": [
+        "POST"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/auth-server.ts",
+        "lib/mongodb.ts"
+      ],
+      "tags": [
+        "data",
+        "infra",
+        "routing"
+      ],
+      "runtime_side_effects": [
+        "mongodb operations"
+      ],
+      "external_dependencies": [
+        "next/server"
+      ]
+    },
+    {
+      "file": "app/api/auth/toggle-sos/route.ts",
+      "module_category": "api-route",
+      "exports": [
+        "POST",
+        "dynamic"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/auth-server.ts",
+        "lib/mongodb.ts"
+      ],
+      "tags": [
+        "data",
+        "infra",
+        "routing"
+      ],
+      "runtime_side_effects": [
+        "mongodb operations"
+      ],
+      "external_dependencies": [
+        "mongodb",
+        "next/server"
+      ]
+    },
+    {
+      "file": "app/api/auth/verify/route.ts",
+      "module_category": "api-route",
+      "exports": [
+        "GET",
+        "dynamic"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/auth-server.ts",
+        "lib/mongodb.ts"
+      ],
+      "tags": [
+        "data",
+        "infra",
+        "routing"
+      ],
+      "runtime_side_effects": [
+        "mongodb operations"
+      ],
+      "external_dependencies": [
+        "mongodb",
+        "next/server"
+      ]
+    },
+    {
+      "file": "app/api/breach-detection/route.ts",
+      "module_category": "api-route",
+      "exports": [
+        "POST",
+        "dynamic"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/database-operations.ts",
+        "lib/models.ts",
+        "lib/mongodb.ts"
+      ],
+      "tags": [
+        "data",
+        "infra",
+        "routing"
+      ],
+      "runtime_side_effects": [
+        "mongodb operations"
+      ],
+      "external_dependencies": [
+        "next/server"
+      ]
+    },
+    {
+      "file": "app/api/dashboard/stats/route.ts",
+      "module_category": "api-route",
+      "exports": [
+        "GET",
+        "dynamic"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/database-operations.ts"
+      ],
+      "tags": [
+        "data",
+        "routing"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "next/server"
+      ]
+    },
+    {
+      "file": "app/api/generate-token/route.ts",
+      "module_category": "api-route",
+      "exports": [
+        "POST",
+        "dynamic"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/auth-server.ts",
+        "lib/mongodb.ts"
+      ],
+      "tags": [
+        "data",
+        "infra",
+        "routing"
+      ],
+      "runtime_side_effects": [
+        "mongodb operations"
+      ],
+      "external_dependencies": [
+        "crypto",
+        "next/server"
+      ]
+    },
+    {
+      "file": "app/api/location/route.ts",
+      "module_category": "api-route",
+      "exports": [
+        "POST",
+        "dynamic"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/auth-server.ts",
+        "lib/database-operations.ts",
+        "lib/websocket-server.ts"
+      ],
+      "tags": [
+        "data",
+        "infra",
+        "routing"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "mongodb",
+        "next/server"
+      ]
+    },
+    {
+      "file": "app/api/locations/[userId]/route.ts",
+      "module_category": "api-route",
+      "exports": [
+        "GET",
+        "dynamic"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/auth-server.ts",
+        "lib/database-operations.ts"
+      ],
+      "tags": [
+        "data",
+        "infra",
+        "routing"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "mongodb",
+        "next/server"
+      ]
+    },
+    {
+      "file": "app/api/sos/route.ts",
+      "module_category": "api-route",
+      "exports": [
+        "POST",
+        "dynamic"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/auth-server.ts",
+        "lib/database-operations.ts",
+        "lib/mongodb.ts",
+        "lib/websocket-server.ts"
+      ],
+      "tags": [
+        "data",
+        "infra",
+        "routing"
+      ],
+      "runtime_side_effects": [
+        "mongodb operations"
+      ],
+      "external_dependencies": [
+        "mongodb",
+        "next/server"
+      ]
+    },
+    {
+      "file": "app/api/tourists/route.ts",
+      "module_category": "api-route",
+      "exports": [
+        "GET",
+        "dynamic"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/database-operations.ts"
+      ],
+      "tags": [
+        "data",
+        "routing"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "next/server"
+      ]
+    },
+    {
+      "file": "app/api/zones/route.ts",
+      "module_category": "api-route",
+      "exports": [
+        "DELETE",
+        "GET",
+        "POST",
+        "PUT"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/models.ts",
+        "lib/mongodb.ts"
+      ],
+      "tags": [
+        "data",
+        "infra",
+        "routing"
+      ],
+      "runtime_side_effects": [
+        "mongodb operations"
+      ],
+      "external_dependencies": [
+        "mongodb",
+        "next/server"
+      ]
+    },
+    {
+      "file": "app/authority/page.tsx",
+      "module_category": "app-route",
+      "exports": [
+        "AuthorityPage",
+        "default"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "components/ui/alert.tsx",
+        "components/ui/button.tsx",
+        "components/ui/card.tsx",
+        "components/ui/input.tsx",
+        "components/ui/label.tsx"
+      ],
+      "tags": [
+        "routing",
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "lucide-react",
+        "next/navigation",
+        "react"
+      ]
+    },
+    {
+      "file": "app/dashboard/page.tsx",
+      "module_category": "app-route",
+      "exports": [
+        "AuthorityDashboard",
+        "default"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "components/enhanced-authority-map.tsx",
+        "components/globe.tsx",
+        "components/ui/badge.tsx",
+        "components/ui/button.tsx",
+        "components/ui/card.tsx",
+        "components/ui/switch.tsx",
+        "components/ui/table.tsx",
+        "components/ui/tabs.tsx",
+        "components/zone-management-panel.tsx",
+        "lib/models.ts"
+      ],
+      "tags": [
+        "routing",
+        "ui"
+      ],
+      "runtime_side_effects": [
+        "network requests",
+        "interval timers"
+      ],
+      "external_dependencies": [
+        "lucide-react",
+        "next/dynamic",
+        "react"
+      ]
+    },
+    {
+      "file": "app/globals.css",
+      "module_category": "app-route",
+      "exports": [],
+      "inbound_imports": [
+        "app/layout.tsx"
+      ],
+      "outbound_imports": [],
+      "tags": [
+        "routing",
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "tailwindcss",
+        "tw-animate-css"
+      ]
+    },
+    {
+      "file": "app/layout.tsx",
+      "module_category": "app-route",
+      "exports": [
+        "RootLayout",
+        "default",
+        "metadata"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "app/globals.css"
+      ],
+      "tags": [
+        "routing",
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@vercel/analytics/next",
+        "geist/font/mono",
+        "geist/font/sans",
+        "next",
+        "next/script",
+        "react"
+      ]
+    },
+    {
+      "file": "app/page.tsx",
+      "module_category": "app-route",
+      "exports": [
+        "Home",
+        "default"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "components/auth-guard.tsx",
+        "components/auth-modal.tsx",
+        "components/dashboard-sidebar.tsx",
+        "components/geofence-alert-banner.tsx",
+        "components/globe.tsx",
+        "components/location-tracker.tsx",
+        "components/map-view.tsx",
+        "components/place-search.tsx",
+        "components/sos-button.tsx",
+        "contexts/auth-context.tsx",
+        "hooks/use-geolocation.ts"
+      ],
+      "tags": [
+        "routing",
+        "ui"
+      ],
+      "runtime_side_effects": [
+        "network requests",
+        "local storage",
+        "timeouts"
+      ],
+      "external_dependencies": [
+        "next/dynamic",
+        "react"
+      ]
+    },
+    {
+      "file": "components.json",
+      "module_category": "config",
+      "exports": [],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "config"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": []
+    },
+    {
+      "file": "components/auth-guard.tsx",
+      "module_category": "component",
+      "exports": [
+        "AuthGuard"
+      ],
+      "inbound_imports": [
+        "app/page.tsx"
+      ],
+      "outbound_imports": [
+        "contexts/auth-context.tsx"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "react"
+      ]
+    },
+    {
+      "file": "components/auth-modal.tsx",
+      "module_category": "component",
+      "exports": [
+        "AuthModal"
+      ],
+      "inbound_imports": [
+        "app/page.tsx"
+      ],
+      "outbound_imports": [
+        "components/tourist-login.tsx",
+        "components/tourist-register.tsx"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "react"
+      ]
+    },
+    {
+      "file": "components/authority-login.tsx",
+      "module_category": "component",
+      "exports": [
+        "AuthorityLogin"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "components/ui/alert.tsx",
+        "components/ui/button.tsx",
+        "components/ui/card.tsx",
+        "components/ui/input.tsx",
+        "components/ui/label.tsx",
+        "contexts/authority-context.tsx"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/authority-map.tsx",
+      "module_category": "component",
+      "exports": [
+        "AuthorityMap",
+        "default"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/models.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [
+        "timeouts",
+        "env reads"
+      ],
+      "external_dependencies": [
+        "react"
+      ]
+    },
+    {
+      "file": "components/connection-status-panel.tsx",
+      "module_category": "component",
+      "exports": [
+        "ConnectionStatusPanel"
+      ],
+      "inbound_imports": [
+        "components/tourist-panel.tsx"
+      ],
+      "outbound_imports": [
+        "components/ui/badge.tsx",
+        "components/ui/button.tsx",
+        "components/ui/card.tsx",
+        "components/ui/input.tsx",
+        "components/ui/label.tsx",
+        "contexts/auth-context.tsx",
+        "hooks/use-toast.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [
+        "network requests",
+        "local storage"
+      ],
+      "external_dependencies": [
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/dashboard-sidebar.tsx",
+      "module_category": "component",
+      "exports": [
+        "DashboardSidebar"
+      ],
+      "inbound_imports": [
+        "app/page.tsx"
+      ],
+      "outbound_imports": [
+        "components/tourist-panel.tsx",
+        "components/ui/button.tsx",
+        "contexts/auth-context.tsx"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/enhanced-authority-map.tsx",
+      "module_category": "component",
+      "exports": [
+        "EnhancedAuthorityMap",
+        "default"
+      ],
+      "inbound_imports": [
+        "app/dashboard/page.tsx"
+      ],
+      "outbound_imports": [
+        "components/ui/button.tsx",
+        "components/ui/label.tsx",
+        "components/ui/switch.tsx",
+        "components/zone-drawing-tool.tsx",
+        "components/zone-visualization.tsx",
+        "lib/models.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [
+        "network requests",
+        "interval timers",
+        "timeouts",
+        "env reads"
+      ],
+      "external_dependencies": [
+        "react"
+      ]
+    },
+    {
+      "file": "components/geofence-alert-banner.tsx",
+      "module_category": "component",
+      "exports": [
+        "GeofenceAlertBanner"
+      ],
+      "inbound_imports": [
+        "app/page.tsx"
+      ],
+      "outbound_imports": [
+        "contexts/auth-context.tsx"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [
+        "network requests",
+        "local storage",
+        "interval timers"
+      ],
+      "external_dependencies": [
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/globe.tsx",
+      "module_category": "component",
+      "exports": [
+        "GlobeComponent",
+        "default"
+      ],
+      "inbound_imports": [
+        "app/dashboard/page.tsx",
+        "app/page.tsx"
+      ],
+      "outbound_imports": [
+        "contexts/auth-context.tsx",
+        "hooks/use-geolocation.ts",
+        "lib/models.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [
+        "network requests",
+        "timeouts",
+        "browser alerts"
+      ],
+      "external_dependencies": [
+        "globe.gl",
+        "react",
+        "swr",
+        "three"
+      ]
+    },
+    {
+      "file": "components/location-tracker.tsx",
+      "module_category": "component",
+      "exports": [
+        "LocationTracker"
+      ],
+      "inbound_imports": [
+        "app/page.tsx"
+      ],
+      "outbound_imports": [
+        "contexts/auth-context.tsx",
+        "hooks/use-geolocation.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [
+        "network requests",
+        "local storage",
+        "interval timers"
+      ],
+      "external_dependencies": [
+        "react"
+      ]
+    },
+    {
+      "file": "components/map-view.tsx",
+      "module_category": "component",
+      "exports": [
+        "MapView",
+        "default"
+      ],
+      "inbound_imports": [
+        "app/page.tsx"
+      ],
+      "outbound_imports": [
+        "components/ui/button.tsx",
+        "components/zone-visualization.tsx",
+        "contexts/auth-context.tsx",
+        "lib/models.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [
+        "network requests",
+        "env reads"
+      ],
+      "external_dependencies": [
+        "lucide-react",
+        "mapbox-gl",
+        "react",
+        "swr"
+      ]
+    },
+    {
+      "file": "components/place-search.tsx",
+      "module_category": "component",
+      "exports": [
+        "PlaceSearch",
+        "default"
+      ],
+      "inbound_imports": [
+        "app/page.tsx"
+      ],
+      "outbound_imports": [
+        "components/ui/button.tsx"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [
+        "network requests",
+        "timeouts"
+      ],
+      "external_dependencies": [
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/sos-button.tsx",
+      "module_category": "component",
+      "exports": [
+        "SOSButton"
+      ],
+      "inbound_imports": [
+        "app/page.tsx"
+      ],
+      "outbound_imports": [
+        "components/ui/button.tsx",
+        "contexts/auth-context.tsx",
+        "hooks/use-geolocation.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [
+        "network requests",
+        "local storage",
+        "browser alerts"
+      ],
+      "external_dependencies": [
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/theme-provider.tsx",
+      "module_category": "component",
+      "exports": [
+        "ThemeProvider"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "next-themes",
+        "react"
+      ]
+    },
+    {
+      "file": "components/tourist-login.tsx",
+      "module_category": "component",
+      "exports": [
+        "TouristLogin"
+      ],
+      "inbound_imports": [
+        "components/auth-modal.tsx"
+      ],
+      "outbound_imports": [
+        "components/ui/alert.tsx",
+        "components/ui/button.tsx",
+        "components/ui/card.tsx",
+        "components/ui/input.tsx",
+        "components/ui/label.tsx",
+        "contexts/auth-context.tsx"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "react"
+      ]
+    },
+    {
+      "file": "components/tourist-panel.tsx",
+      "module_category": "component",
+      "exports": [
+        "TouristPanel"
+      ],
+      "inbound_imports": [
+        "components/dashboard-sidebar.tsx"
+      ],
+      "outbound_imports": [
+        "components/connection-status-panel.tsx",
+        "components/ui/badge.tsx",
+        "components/ui/button.tsx",
+        "components/ui/card.tsx",
+        "contexts/auth-context.tsx",
+        "hooks/use-geolocation.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [
+        "network requests",
+        "local storage",
+        "interval timers",
+        "timeouts"
+      ],
+      "external_dependencies": [
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/tourist-register.tsx",
+      "module_category": "component",
+      "exports": [
+        "TouristRegister"
+      ],
+      "inbound_imports": [
+        "components/auth-modal.tsx"
+      ],
+      "outbound_imports": [
+        "components/ui/alert.tsx",
+        "components/ui/button.tsx",
+        "components/ui/card.tsx",
+        "components/ui/input.tsx",
+        "components/ui/label.tsx",
+        "components/ui/select.tsx",
+        "contexts/auth-context.tsx"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/accordion.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Accordion",
+        "AccordionContent",
+        "AccordionItem",
+        "AccordionTrigger"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-accordion",
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/alert-dialog.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "AlertDialog",
+        "AlertDialogAction",
+        "AlertDialogCancel",
+        "AlertDialogContent",
+        "AlertDialogDescription",
+        "AlertDialogFooter",
+        "AlertDialogHeader",
+        "AlertDialogOverlay",
+        "AlertDialogPortal",
+        "AlertDialogTitle",
+        "AlertDialogTrigger"
+      ],
+      "inbound_imports": [
+        "components/zone-management-panel.tsx"
+      ],
+      "outbound_imports": [
+        "components/ui/button.tsx",
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-alert-dialog",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/alert.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Alert",
+        "AlertDescription",
+        "AlertTitle"
+      ],
+      "inbound_imports": [
+        "app/authority/page.tsx",
+        "components/authority-login.tsx",
+        "components/tourist-login.tsx",
+        "components/tourist-register.tsx"
+      ],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "class-variance-authority",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/aspect-ratio.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "AspectRatio"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-aspect-ratio"
+      ]
+    },
+    {
+      "file": "components/ui/avatar.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Avatar",
+        "AvatarFallback",
+        "AvatarImage"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-avatar",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/badge.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Badge",
+        "badgeVariants"
+      ],
+      "inbound_imports": [
+        "app/dashboard/page.tsx",
+        "components/connection-status-panel.tsx",
+        "components/tourist-panel.tsx",
+        "components/zone-drawing-tool.tsx",
+        "components/zone-management-panel.tsx"
+      ],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/breadcrumb.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Breadcrumb",
+        "BreadcrumbEllipsis",
+        "BreadcrumbItem",
+        "BreadcrumbLink",
+        "BreadcrumbList",
+        "BreadcrumbPage",
+        "BreadcrumbSeparator"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-slot",
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/button.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Button",
+        "buttonVariants"
+      ],
+      "inbound_imports": [
+        "app/authority/page.tsx",
+        "app/dashboard/page.tsx",
+        "components/authority-login.tsx",
+        "components/connection-status-panel.tsx",
+        "components/dashboard-sidebar.tsx",
+        "components/enhanced-authority-map.tsx",
+        "components/map-view.tsx",
+        "components/place-search.tsx",
+        "components/sos-button.tsx",
+        "components/tourist-login.tsx",
+        "components/tourist-panel.tsx",
+        "components/tourist-register.tsx",
+        "components/ui/alert-dialog.tsx",
+        "components/ui/calendar.tsx",
+        "components/ui/carousel.tsx",
+        "components/ui/pagination.tsx",
+        "components/ui/sidebar.tsx",
+        "components/zone-drawing-tool.tsx",
+        "components/zone-management-panel.tsx"
+      ],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/calendar.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Calendar",
+        "CalendarDayButton"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "components/ui/button.tsx",
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "lucide-react",
+        "react",
+        "react-day-picker"
+      ]
+    },
+    {
+      "file": "components/ui/card.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Card",
+        "CardAction",
+        "CardContent",
+        "CardDescription",
+        "CardFooter",
+        "CardHeader",
+        "CardTitle"
+      ],
+      "inbound_imports": [
+        "app/authority/page.tsx",
+        "app/dashboard/page.tsx",
+        "components/authority-login.tsx",
+        "components/connection-status-panel.tsx",
+        "components/tourist-login.tsx",
+        "components/tourist-panel.tsx",
+        "components/tourist-register.tsx",
+        "components/zone-management-panel.tsx"
+      ],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/carousel.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Carousel",
+        "CarouselContent",
+        "CarouselItem",
+        "CarouselNext",
+        "CarouselPrevious",
+        "type CarouselApi"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "components/ui/button.tsx",
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "embla-carousel-react",
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/chart.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "ChartConfig",
+        "ChartContainer",
+        "ChartLegend",
+        "ChartLegendContent",
+        "ChartStyle",
+        "ChartTooltip",
+        "ChartTooltipContent"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "react",
+        "recharts"
+      ]
+    },
+    {
+      "file": "components/ui/checkbox.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Checkbox"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-checkbox",
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/collapsible.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Collapsible",
+        "CollapsibleContent",
+        "CollapsibleTrigger"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-collapsible"
+      ]
+    },
+    {
+      "file": "components/ui/command.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Command",
+        "CommandDialog",
+        "CommandEmpty",
+        "CommandGroup",
+        "CommandInput",
+        "CommandItem",
+        "CommandList",
+        "CommandSeparator",
+        "CommandShortcut"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "components/ui/dialog.tsx",
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "cmdk",
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/context-menu.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "ContextMenu",
+        "ContextMenuCheckboxItem",
+        "ContextMenuContent",
+        "ContextMenuGroup",
+        "ContextMenuItem",
+        "ContextMenuLabel",
+        "ContextMenuPortal",
+        "ContextMenuRadioGroup",
+        "ContextMenuRadioItem",
+        "ContextMenuSeparator",
+        "ContextMenuShortcut",
+        "ContextMenuSub",
+        "ContextMenuSubContent",
+        "ContextMenuSubTrigger",
+        "ContextMenuTrigger"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-context-menu",
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/dialog.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Dialog",
+        "DialogClose",
+        "DialogContent",
+        "DialogDescription",
+        "DialogFooter",
+        "DialogHeader",
+        "DialogOverlay",
+        "DialogPortal",
+        "DialogTitle",
+        "DialogTrigger"
+      ],
+      "inbound_imports": [
+        "components/ui/command.tsx",
+        "components/zone-drawing-tool.tsx",
+        "components/zone-management-panel.tsx"
+      ],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-dialog",
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/drawer.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Drawer",
+        "DrawerClose",
+        "DrawerContent",
+        "DrawerDescription",
+        "DrawerFooter",
+        "DrawerHeader",
+        "DrawerOverlay",
+        "DrawerPortal",
+        "DrawerTitle",
+        "DrawerTrigger"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "react",
+        "vaul"
+      ]
+    },
+    {
+      "file": "components/ui/dropdown-menu.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "DropdownMenu",
+        "DropdownMenuCheckboxItem",
+        "DropdownMenuContent",
+        "DropdownMenuGroup",
+        "DropdownMenuItem",
+        "DropdownMenuLabel",
+        "DropdownMenuPortal",
+        "DropdownMenuRadioGroup",
+        "DropdownMenuRadioItem",
+        "DropdownMenuSeparator",
+        "DropdownMenuShortcut",
+        "DropdownMenuSub",
+        "DropdownMenuSubContent",
+        "DropdownMenuSubTrigger",
+        "DropdownMenuTrigger"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-dropdown-menu",
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/form.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Form",
+        "FormControl",
+        "FormDescription",
+        "FormField",
+        "FormItem",
+        "FormLabel",
+        "FormMessage",
+        "useFormField"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "components/ui/label.tsx",
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-label",
+        "@radix-ui/react-slot",
+        "react",
+        "react-hook-form"
+      ]
+    },
+    {
+      "file": "components/ui/hover-card.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "HoverCard",
+        "HoverCardContent",
+        "HoverCardTrigger"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-hover-card",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/input-otp.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "InputOTP",
+        "InputOTPGroup",
+        "InputOTPSeparator",
+        "InputOTPSlot"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "input-otp",
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/input.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Input"
+      ],
+      "inbound_imports": [
+        "app/authority/page.tsx",
+        "components/authority-login.tsx",
+        "components/connection-status-panel.tsx",
+        "components/tourist-login.tsx",
+        "components/tourist-register.tsx",
+        "components/ui/sidebar.tsx",
+        "components/zone-drawing-tool.tsx",
+        "components/zone-management-panel.tsx"
+      ],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/label.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Label"
+      ],
+      "inbound_imports": [
+        "app/authority/page.tsx",
+        "components/authority-login.tsx",
+        "components/connection-status-panel.tsx",
+        "components/enhanced-authority-map.tsx",
+        "components/tourist-login.tsx",
+        "components/tourist-register.tsx",
+        "components/ui/form.tsx",
+        "components/zone-drawing-tool.tsx",
+        "components/zone-management-panel.tsx"
+      ],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-label",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/menubar.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Menubar",
+        "MenubarCheckboxItem",
+        "MenubarContent",
+        "MenubarGroup",
+        "MenubarItem",
+        "MenubarLabel",
+        "MenubarMenu",
+        "MenubarPortal",
+        "MenubarRadioGroup",
+        "MenubarRadioItem",
+        "MenubarSeparator",
+        "MenubarShortcut",
+        "MenubarSub",
+        "MenubarSubContent",
+        "MenubarSubTrigger",
+        "MenubarTrigger"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-menubar",
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/navigation-menu.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "NavigationMenu",
+        "NavigationMenuContent",
+        "NavigationMenuIndicator",
+        "NavigationMenuItem",
+        "NavigationMenuLink",
+        "NavigationMenuList",
+        "NavigationMenuTrigger",
+        "NavigationMenuViewport",
+        "navigationMenuTriggerStyle"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-navigation-menu",
+        "class-variance-authority",
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/pagination.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Pagination",
+        "PaginationContent",
+        "PaginationEllipsis",
+        "PaginationItem",
+        "PaginationLink",
+        "PaginationNext",
+        "PaginationPrevious"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "components/ui/button.tsx",
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/popover.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Popover",
+        "PopoverAnchor",
+        "PopoverContent",
+        "PopoverTrigger"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-popover",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/progress.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Progress"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-progress",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/radio-group.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "RadioGroup",
+        "RadioGroupItem"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-radio-group",
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/resizable.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "ResizableHandle",
+        "ResizablePanel",
+        "ResizablePanelGroup"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "lucide-react",
+        "react",
+        "react-resizable-panels"
+      ]
+    },
+    {
+      "file": "components/ui/scroll-area.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "ScrollArea",
+        "ScrollBar"
+      ],
+      "inbound_imports": [
+        "components/zone-management-panel.tsx"
+      ],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-scroll-area",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/select.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Select",
+        "SelectContent",
+        "SelectGroup",
+        "SelectItem",
+        "SelectLabel",
+        "SelectScrollDownButton",
+        "SelectScrollUpButton",
+        "SelectSeparator",
+        "SelectTrigger",
+        "SelectValue"
+      ],
+      "inbound_imports": [
+        "components/tourist-register.tsx",
+        "components/zone-drawing-tool.tsx",
+        "components/zone-management-panel.tsx"
+      ],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-select",
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/separator.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Separator"
+      ],
+      "inbound_imports": [
+        "components/ui/sidebar.tsx"
+      ],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-separator",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/sheet.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Sheet",
+        "SheetClose",
+        "SheetContent",
+        "SheetDescription",
+        "SheetFooter",
+        "SheetHeader",
+        "SheetTitle",
+        "SheetTrigger"
+      ],
+      "inbound_imports": [
+        "components/ui/sidebar.tsx"
+      ],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-dialog",
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/sidebar.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Sidebar",
+        "SidebarContent",
+        "SidebarFooter",
+        "SidebarGroup",
+        "SidebarGroupAction",
+        "SidebarGroupContent",
+        "SidebarGroupLabel",
+        "SidebarHeader",
+        "SidebarInput",
+        "SidebarInset",
+        "SidebarMenu",
+        "SidebarMenuAction",
+        "SidebarMenuBadge",
+        "SidebarMenuButton",
+        "SidebarMenuItem",
+        "SidebarMenuSkeleton",
+        "SidebarMenuSub",
+        "SidebarMenuSubButton",
+        "SidebarMenuSubItem",
+        "SidebarProvider",
+        "SidebarRail",
+        "SidebarSeparator",
+        "SidebarTrigger",
+        "useSidebar"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "components/ui/button.tsx",
+        "components/ui/input.tsx",
+        "components/ui/separator.tsx",
+        "components/ui/sheet.tsx",
+        "components/ui/skeleton.tsx",
+        "components/ui/tooltip.tsx",
+        "hooks/use-mobile.ts",
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [
+        "cookie reads/writes"
+      ],
+      "external_dependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority",
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/skeleton.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Skeleton"
+      ],
+      "inbound_imports": [
+        "components/ui/sidebar.tsx"
+      ],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": []
+    },
+    {
+      "file": "components/ui/slider.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Slider"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-slider",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/sonner.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Toaster"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "next-themes",
+        "sonner"
+      ]
+    },
+    {
+      "file": "components/ui/switch.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Switch"
+      ],
+      "inbound_imports": [
+        "app/dashboard/page.tsx",
+        "components/enhanced-authority-map.tsx",
+        "components/zone-management-panel.tsx"
+      ],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-switch",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/table.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Table",
+        "TableBody",
+        "TableCaption",
+        "TableCell",
+        "TableFooter",
+        "TableHead",
+        "TableHeader",
+        "TableRow"
+      ],
+      "inbound_imports": [
+        "app/dashboard/page.tsx"
+      ],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/tabs.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Tabs",
+        "TabsContent",
+        "TabsList",
+        "TabsTrigger"
+      ],
+      "inbound_imports": [
+        "app/dashboard/page.tsx"
+      ],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-tabs",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/textarea.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Textarea"
+      ],
+      "inbound_imports": [
+        "components/zone-drawing-tool.tsx",
+        "components/zone-management-panel.tsx"
+      ],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/toast.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Toast",
+        "ToastAction",
+        "ToastClose",
+        "ToastDescription",
+        "ToastProvider",
+        "ToastTitle",
+        "ToastViewport",
+        "type ToastActionElement",
+        "type ToastProps"
+      ],
+      "inbound_imports": [
+        "components/ui/toaster.tsx",
+        "components/ui/use-toast.ts",
+        "hooks/use-toast.ts"
+      ],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-toast",
+        "class-variance-authority",
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/toaster.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Toaster"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "components/ui/toast.tsx",
+        "hooks/use-toast.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": []
+    },
+    {
+      "file": "components/ui/toggle-group.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "ToggleGroup",
+        "ToggleGroupItem"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "components/ui/toggle.tsx",
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-toggle-group",
+        "class-variance-authority",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/toggle.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Toggle",
+        "toggleVariants"
+      ],
+      "inbound_imports": [
+        "components/ui/toggle-group.tsx"
+      ],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-toggle",
+        "class-variance-authority",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/tooltip.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "Tooltip",
+        "TooltipContent",
+        "TooltipProvider",
+        "TooltipTrigger"
+      ],
+      "inbound_imports": [
+        "components/ui/sidebar.tsx"
+      ],
+      "outbound_imports": [
+        "lib/utils.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "@radix-ui/react-tooltip",
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/use-mobile.tsx",
+      "module_category": "ui-component",
+      "exports": [
+        "useIsMobile"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "react"
+      ]
+    },
+    {
+      "file": "components/ui/use-toast.ts",
+      "module_category": "ui-component",
+      "exports": [
+        "reducer",
+        "toast",
+        "useToast"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "components/ui/toast.tsx"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [
+        "timeouts"
+      ],
+      "external_dependencies": [
+        "react"
+      ]
+    },
+    {
+      "file": "components/zone-drawing-tool.tsx",
+      "module_category": "component",
+      "exports": [
+        "ZoneDrawingTool"
+      ],
+      "inbound_imports": [
+        "components/enhanced-authority-map.tsx"
+      ],
+      "outbound_imports": [
+        "components/ui/badge.tsx",
+        "components/ui/button.tsx",
+        "components/ui/dialog.tsx",
+        "components/ui/input.tsx",
+        "components/ui/label.tsx",
+        "components/ui/select.tsx",
+        "components/ui/textarea.tsx",
+        "lib/models.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [
+        "network requests",
+        "browser alerts"
+      ],
+      "external_dependencies": [
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/zone-management-panel.tsx",
+      "module_category": "component",
+      "exports": [
+        "ZoneManagementPanel"
+      ],
+      "inbound_imports": [
+        "app/dashboard/page.tsx"
+      ],
+      "outbound_imports": [
+        "components/ui/alert-dialog.tsx",
+        "components/ui/badge.tsx",
+        "components/ui/button.tsx",
+        "components/ui/card.tsx",
+        "components/ui/dialog.tsx",
+        "components/ui/input.tsx",
+        "components/ui/label.tsx",
+        "components/ui/scroll-area.tsx",
+        "components/ui/select.tsx",
+        "components/ui/switch.tsx",
+        "components/ui/textarea.tsx",
+        "lib/models.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [
+        "network requests",
+        "browser alerts"
+      ],
+      "external_dependencies": [
+        "lucide-react",
+        "react"
+      ]
+    },
+    {
+      "file": "components/zone-visualization.tsx",
+      "module_category": "component",
+      "exports": [
+        "ZoneVisualization"
+      ],
+      "inbound_imports": [
+        "components/enhanced-authority-map.tsx",
+        "components/map-view.tsx"
+      ],
+      "outbound_imports": [
+        "lib/models.ts"
+      ],
+      "tags": [
+        "ui"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "react"
+      ]
+    },
+    {
+      "file": "contexts/auth-context.tsx",
+      "module_category": "context",
+      "exports": [
+        "AuthProvider",
+        "useAuth"
+      ],
+      "inbound_imports": [
+        "app/page.tsx",
+        "components/auth-guard.tsx",
+        "components/connection-status-panel.tsx",
+        "components/dashboard-sidebar.tsx",
+        "components/geofence-alert-banner.tsx",
+        "components/globe.tsx",
+        "components/location-tracker.tsx",
+        "components/map-view.tsx",
+        "components/sos-button.tsx",
+        "components/tourist-login.tsx",
+        "components/tourist-panel.tsx",
+        "components/tourist-register.tsx",
+        "hooks/use-geolocation.ts"
+      ],
+      "outbound_imports": [
+        "lib/auth-client.ts"
+      ],
+      "tags": [
+        "state"
+      ],
+      "runtime_side_effects": [
+        "network requests",
+        "local storage",
+        "cookie reads/writes"
+      ],
+      "external_dependencies": [
+        "react"
+      ]
+    },
+    {
+      "file": "contexts/authority-context.tsx",
+      "module_category": "context",
+      "exports": [
+        "AuthorityProvider",
+        "useAuthority"
+      ],
+      "inbound_imports": [
+        "components/authority-login.tsx"
+      ],
+      "outbound_imports": [],
+      "tags": [
+        "state"
+      ],
+      "runtime_side_effects": [
+        "local storage",
+        "cookie reads/writes"
+      ],
+      "external_dependencies": [
+        "react"
+      ]
+    },
+    {
+      "file": "docs/DATABASE.md",
+      "module_category": "documentation",
+      "exports": [],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "infra"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": []
+    },
+    {
+      "file": "hooks/use-geolocation.ts",
+      "module_category": "hook",
+      "exports": [
+        "useGeolocation"
+      ],
+      "inbound_imports": [
+        "app/page.tsx",
+        "components/globe.tsx",
+        "components/location-tracker.tsx",
+        "components/sos-button.tsx",
+        "components/tourist-panel.tsx"
+      ],
+      "outbound_imports": [
+        "contexts/auth-context.tsx"
+      ],
+      "tags": [
+        "state"
+      ],
+      "runtime_side_effects": [
+        "geolocation access"
+      ],
+      "external_dependencies": [
+        "react"
+      ]
+    },
+    {
+      "file": "hooks/use-mobile.ts",
+      "module_category": "hook",
+      "exports": [
+        "useIsMobile"
+      ],
+      "inbound_imports": [
+        "components/ui/sidebar.tsx"
+      ],
+      "outbound_imports": [],
+      "tags": [
+        "state"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "react"
+      ]
+    },
+    {
+      "file": "hooks/use-toast.ts",
+      "module_category": "hook",
+      "exports": [
+        "reducer",
+        "toast",
+        "useToast"
+      ],
+      "inbound_imports": [
+        "components/connection-status-panel.tsx",
+        "components/ui/toaster.tsx"
+      ],
+      "outbound_imports": [
+        "components/ui/toast.tsx"
+      ],
+      "tags": [
+        "state"
+      ],
+      "runtime_side_effects": [
+        "timeouts"
+      ],
+      "external_dependencies": [
+        "react"
+      ]
+    },
+    {
+      "file": "hooks/use-websocket.ts",
+      "module_category": "hook",
+      "exports": [
+        "useWebSocket"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "state"
+      ],
+      "runtime_side_effects": [
+        "timeouts"
+      ],
+      "external_dependencies": [
+        "react"
+      ]
+    },
+    {
+      "file": "lib/auth-client.ts",
+      "module_category": "library",
+      "exports": [
+        "Authority",
+        "EnhancedTourist",
+        "Tourist",
+        "sanitizeInput",
+        "validateEmail",
+        "validatePassword",
+        "verifyTokenClient"
+      ],
+      "inbound_imports": [
+        "contexts/auth-context.tsx"
+      ],
+      "outbound_imports": [],
+      "tags": [
+        "data"
+      ],
+      "runtime_side_effects": [
+        "env reads"
+      ],
+      "external_dependencies": []
+    },
+    {
+      "file": "lib/auth-middleware.ts",
+      "module_category": "library",
+      "exports": [
+        "verifyToken"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [
+        "lib/env.ts"
+      ],
+      "tags": [
+        "data"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "jsonwebtoken"
+      ]
+    },
+    {
+      "file": "lib/auth-server.ts",
+      "module_category": "library",
+      "exports": [
+        "Authority",
+        "EnhancedTourist",
+        "Tourist",
+        "checkRateLimit",
+        "comparePassword",
+        "findAuthorityByEmail",
+        "generateAuthorityToken",
+        "generateToken",
+        "hashPassword",
+        "resetRateLimit",
+        "sanitizeInput",
+        "updateAuthorityLastLogin",
+        "validateEmail",
+        "validatePassword",
+        "verifyToken"
+      ],
+      "inbound_imports": [
+        "app/api/auth/authority/signin/route.ts",
+        "app/api/auth/signin/route.ts",
+        "app/api/auth/signup/route.ts",
+        "app/api/auth/toggle-sos/route.ts",
+        "app/api/auth/verify/route.ts",
+        "app/api/generate-token/route.ts",
+        "app/api/location/route.ts",
+        "app/api/locations/[userId]/route.ts",
+        "app/api/sos/route.ts",
+        "lib/websocket-server.ts"
+      ],
+      "outbound_imports": [
+        "lib/env.ts",
+        "lib/mongodb.ts"
+      ],
+      "tags": [
+        "data",
+        "infra"
+      ],
+      "runtime_side_effects": [
+        "mongodb operations"
+      ],
+      "external_dependencies": [
+        "bcryptjs",
+        "jsonwebtoken",
+        "mongodb"
+      ]
+    },
+    {
+      "file": "lib/database-operations.ts",
+      "module_category": "library",
+      "exports": [
+        "createAlert",
+        "createTourist",
+        "deleteAlert",
+        "findAuthorityByEmail",
+        "findTouristByEmail",
+        "findUnresolvedAlertByUserAndType",
+        "getActiveAlerts",
+        "getAllTouristsWithLocation",
+        "getDashboardStats",
+        "getLocationHistory",
+        "getNearbyTourists",
+        "resolveAlert",
+        "resolveUnresolvedAlertsByUserAndType",
+        "updateAuthorityLastLogin",
+        "updateTouristLocation"
+      ],
+      "inbound_imports": [
+        "app/api/alerts/route.ts",
+        "app/api/breach-detection/route.ts",
+        "app/api/dashboard/stats/route.ts",
+        "app/api/location/route.ts",
+        "app/api/locations/[userId]/route.ts",
+        "app/api/sos/route.ts",
+        "app/api/tourists/route.ts"
+      ],
+      "outbound_imports": [
+        "lib/models.ts",
+        "lib/mongodb.ts"
+      ],
+      "tags": [
+        "data",
+        "infra"
+      ],
+      "runtime_side_effects": [
+        "mongodb operations"
+      ],
+      "external_dependencies": [
+        "mongodb"
+      ]
+    },
+    {
+      "file": "lib/env.ts",
+      "module_category": "library",
+      "exports": [
+        "env",
+        "validateEnvironment"
+      ],
+      "inbound_imports": [
+        "lib/auth-middleware.ts",
+        "lib/auth-server.ts"
+      ],
+      "outbound_imports": [],
+      "tags": [
+        "data",
+        "infra"
+      ],
+      "runtime_side_effects": [
+        "env reads"
+      ],
+      "external_dependencies": []
+    },
+    {
+      "file": "lib/models.ts",
+      "module_category": "library",
+      "exports": [
+        "Alert",
+        "ApiResponse",
+        "Authority",
+        "DashboardStats",
+        "LocationHistory",
+        "Tourist",
+        "WebSocketMessage",
+        "Zone"
+      ],
+      "inbound_imports": [
+        "app/api/breach-detection/route.ts",
+        "app/api/zones/route.ts",
+        "app/dashboard/page.tsx",
+        "components/authority-map.tsx",
+        "components/enhanced-authority-map.tsx",
+        "components/globe.tsx",
+        "components/map-view.tsx",
+        "components/zone-drawing-tool.tsx",
+        "components/zone-management-panel.tsx",
+        "components/zone-visualization.tsx",
+        "lib/database-operations.ts",
+        "lib/websocket-server.ts"
+      ],
+      "outbound_imports": [],
+      "tags": [
+        "data",
+        "infra"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "mongodb"
+      ]
+    },
+    {
+      "file": "lib/mongodb.ts",
+      "module_category": "library",
+      "exports": [
+        "connectToDatabase",
+        "default",
+        "getDatabase"
+      ],
+      "inbound_imports": [
+        "app/api/auth/signin/route.ts",
+        "app/api/auth/signup/route.ts",
+        "app/api/auth/toggle-sos/route.ts",
+        "app/api/auth/verify/route.ts",
+        "app/api/breach-detection/route.ts",
+        "app/api/generate-token/route.ts",
+        "app/api/sos/route.ts",
+        "app/api/zones/route.ts",
+        "lib/auth-server.ts",
+        "lib/database-operations.ts"
+      ],
+      "outbound_imports": [],
+      "tags": [
+        "data",
+        "infra"
+      ],
+      "runtime_side_effects": [
+        "mongodb client connection",
+        "env reads"
+      ],
+      "external_dependencies": [
+        "mongodb"
+      ]
+    },
+    {
+      "file": "lib/security.ts",
+      "module_category": "library",
+      "exports": [
+        "SecurityUtils",
+        "logSecurityEvent"
+      ],
+      "inbound_imports": [
+        "app/api/auth/authority/signin/route.ts"
+      ],
+      "outbound_imports": [],
+      "tags": [
+        "data"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "crypto",
+        "express-rate-limit"
+      ]
+    },
+    {
+      "file": "lib/utils.ts",
+      "module_category": "library",
+      "exports": [
+        "cn"
+      ],
+      "inbound_imports": [
+        "components/ui/accordion.tsx",
+        "components/ui/alert-dialog.tsx",
+        "components/ui/alert.tsx",
+        "components/ui/avatar.tsx",
+        "components/ui/badge.tsx",
+        "components/ui/breadcrumb.tsx",
+        "components/ui/button.tsx",
+        "components/ui/calendar.tsx",
+        "components/ui/card.tsx",
+        "components/ui/carousel.tsx",
+        "components/ui/chart.tsx",
+        "components/ui/checkbox.tsx",
+        "components/ui/command.tsx",
+        "components/ui/context-menu.tsx",
+        "components/ui/dialog.tsx",
+        "components/ui/drawer.tsx",
+        "components/ui/dropdown-menu.tsx",
+        "components/ui/form.tsx",
+        "components/ui/hover-card.tsx",
+        "components/ui/input-otp.tsx",
+        "components/ui/input.tsx",
+        "components/ui/label.tsx",
+        "components/ui/menubar.tsx",
+        "components/ui/navigation-menu.tsx",
+        "components/ui/pagination.tsx",
+        "components/ui/popover.tsx",
+        "components/ui/progress.tsx",
+        "components/ui/radio-group.tsx",
+        "components/ui/resizable.tsx",
+        "components/ui/scroll-area.tsx",
+        "components/ui/select.tsx",
+        "components/ui/separator.tsx",
+        "components/ui/sheet.tsx",
+        "components/ui/sidebar.tsx",
+        "components/ui/skeleton.tsx",
+        "components/ui/slider.tsx",
+        "components/ui/switch.tsx",
+        "components/ui/table.tsx",
+        "components/ui/tabs.tsx",
+        "components/ui/textarea.tsx",
+        "components/ui/toast.tsx",
+        "components/ui/toggle-group.tsx",
+        "components/ui/toggle.tsx",
+        "components/ui/tooltip.tsx"
+      ],
+      "outbound_imports": [],
+      "tags": [
+        "data"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ]
+    },
+    {
+      "file": "lib/websocket-server.ts",
+      "module_category": "library",
+      "exports": [
+        "WebSocketManager",
+        "getWebSocketManager",
+        "initializeWebSocket"
+      ],
+      "inbound_imports": [
+        "app/api/location/route.ts",
+        "app/api/sos/route.ts"
+      ],
+      "outbound_imports": [
+        "lib/auth-server.ts",
+        "lib/models.ts"
+      ],
+      "tags": [
+        "data",
+        "infra"
+      ],
+      "runtime_side_effects": [
+        "env reads"
+      ],
+      "external_dependencies": [
+        "http",
+        "socket.io"
+      ]
+    },
+    {
+      "file": "middleware.ts",
+      "module_category": "config",
+      "exports": [
+        "config",
+        "middleware"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "config"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "next/server"
+      ]
+    },
+    {
+      "file": "mobile-app/Saarthi.apk",
+      "module_category": "mobile-binary",
+      "exports": [],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "infra"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": []
+    },
+    {
+      "file": "mobile-app/app-release.apk",
+      "module_category": "mobile-binary",
+      "exports": [],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "infra"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": []
+    },
+    {
+      "file": "next.config.mjs",
+      "module_category": "config",
+      "exports": [
+        "default"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "config"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "next"
+      ]
+    },
+    {
+      "file": "package.json",
+      "module_category": "config",
+      "exports": [],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "config",
+        "infra"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": []
+    },
+    {
+      "file": "postcss.config.mjs",
+      "module_category": "config",
+      "exports": [
+        "default"
+      ],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "config"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "postcss-load-config"
+      ]
+    },
+    {
+      "file": "public/placeholder-logo.png",
+      "module_category": "asset",
+      "exports": [],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "infra"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": []
+    },
+    {
+      "file": "public/placeholder-logo.svg",
+      "module_category": "asset",
+      "exports": [],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "infra"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": []
+    },
+    {
+      "file": "public/placeholder-user.jpg",
+      "module_category": "asset",
+      "exports": [],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "infra"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": []
+    },
+    {
+      "file": "public/placeholder.jpg",
+      "module_category": "asset",
+      "exports": [],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "infra"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": []
+    },
+    {
+      "file": "public/placeholder.svg",
+      "module_category": "asset",
+      "exports": [],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "infra"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": []
+    },
+    {
+      "file": "scripts/setup-enhanced-mongodb-indexes.js",
+      "module_category": "script",
+      "exports": [],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "infra"
+      ],
+      "runtime_side_effects": [
+        "mongodb client connection",
+        "mongodb operations",
+        "env reads"
+      ],
+      "external_dependencies": [
+        "mongodb"
+      ]
+    },
+    {
+      "file": "scripts/setup-mongodb-indexes.js",
+      "module_category": "script",
+      "exports": [],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "infra"
+      ],
+      "runtime_side_effects": [
+        "mongodb client connection",
+        "mongodb operations",
+        "env reads"
+      ],
+      "external_dependencies": [
+        "mongodb"
+      ]
+    },
+    {
+      "file": "scripts/setup-zones-collection.js",
+      "module_category": "script",
+      "exports": [],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "infra"
+      ],
+      "runtime_side_effects": [
+        "mongodb client connection",
+        "mongodb operations",
+        "env reads"
+      ],
+      "external_dependencies": [
+        "mongodb"
+      ]
+    },
+    {
+      "file": "styles/globals.css",
+      "module_category": "style",
+      "exports": [],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [],
+      "runtime_side_effects": [],
+      "external_dependencies": [
+        "tailwindcss",
+        "tw-animate-css"
+      ]
+    },
+    {
+      "file": "tsconfig.json",
+      "module_category": "config",
+      "exports": [],
+      "inbound_imports": [],
+      "outbound_imports": [],
+      "tags": [
+        "config"
+      ],
+      "runtime_side_effects": [],
+      "external_dependencies": []
+    }
+  ]
+}
