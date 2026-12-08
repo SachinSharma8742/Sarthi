@@ -1,0 +1,23 @@
+# Exclude non-web assets and large binaries from Vercel deployment
+mobile-app/
+*.apk
+*.aab
+*.ipa
+
+# Documentation and diagrams
+docs/
+README.md
+System Architecture.png
+
+# One-off database setup scripts
+scripts/
+
+# Local / IDE / OS files
+.git/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+.env*.local
